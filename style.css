@@ -1,0 +1,17 @@
+*{
+    margin: 0%;
+}
+h1 {
+    background-color: black;
+    color: aqua;
+    margin: 50px;
+    padding: 100px;
+    border: 80ox;
+}
+.grupo{
+    background-color: rgb(99, 216, 216);
+    color: rgb(183, 255, 0);
+    margin: 100px;
+    padding: 200px;
+    border-radius: 20px;
+}
